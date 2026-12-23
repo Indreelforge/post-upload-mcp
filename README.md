@@ -35,7 +35,7 @@ https://api.post-upload.com/mcp
 | **Plans** | Every plan, including Free. Plan limits apply: the Free plan has 10 uploads a month and no TikTok. See [pricing](https://post-upload.com/pricing). |
 | **Rate limit** | Same as the REST API, plus 60 tool calls a minute per connection |
 
-This repository holds the public listing material: this README, the [`server.json`](server.json) registry manifest and [example client configs](examples/). The server itself is operated by Post-Upload and is not open source.
+This repository holds the public listing material: this README, the [`server.json`](server.json) registry manifest, a [Claude Code plugin](.claude-plugin/plugin.json) and [example client configs](examples/). The server itself is operated by Post-Upload and is not open source.
 
 ## Supported networks
 
@@ -58,6 +58,16 @@ Add Post-Upload from the [Claude directory](https://claude.ai/directory/post-upl
 3. Sign in, tick **Also allow publishing** if ChatGPT should post, and click **Allow**.
 
 ### Claude Code
+
+Install the plugin (Claude Code 2.1.275 or later), then run `/mcp` and sign in to Post-Upload:
+
+```
+/plugin install post-upload --marketplace Indreelforge/post-upload-mcp
+```
+
+On older versions, run `/plugin marketplace add Indreelforge/post-upload-mcp` and then `/plugin install post-upload@post-upload`.
+
+Or add the server with an API key instead:
 
 ```bash
 claude mcp add --transport http post-upload https://api.post-upload.com/mcp \

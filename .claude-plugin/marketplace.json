@@ -1,0 +1,20 @@
+{
+  "name": "post-upload",
+  "owner": {
+    "name": "Post-Upload",
+    "url": "https://post-upload.com"
+  },
+  "metadata": {
+    "description": "Post-Upload plugins for Claude Code"
+  },
+  "plugins": [
+    {
+      "name": "post-upload",
+      "source": "./",
+      "description": "Publish, schedule and analyse posts on 22 social networks through the hosted Post-Upload MCP server.",
+      "version": "1.0.0",
+      "category": "productivity",
+      "homepage": "https://docs.post-upload.com/guides/mcp-server"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "post-upload",
+  "version": "1.0.0",
+  "description": "Publish, schedule and analyse posts on 22 social networks from Claude Code through the hosted Post-Upload MCP server (OAuth sign-in, no API key needed).",
+  "author": {
+    "name": "Post-Upload",
+    "url": "https://post-upload.com"
+  },
+  "homepage": "https://docs.post-upload.com/guides/mcp-server",
+  "repository": "https://github.com/Indreelforge/post-upload-mcp",
+  "license": "MIT",
+  "keywords": ["mcp", "social-media", "scheduling", "instagram", "tiktok", "youtube", "linkedin"]
+}
