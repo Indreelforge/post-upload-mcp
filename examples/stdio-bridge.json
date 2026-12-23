@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "post-upload": {
+      "command": "npx",
+      "args": ["-y", "post-upload", "mcp"],
+      "env": { "POST_UPLOAD_API_KEY": "YOUR_API_KEY" }
+    }
+  }
+}

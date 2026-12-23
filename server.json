@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.post-upload/post-upload",
+  "description": "Publish, schedule and analyse posts across 22 social platforms from your AI assistant.",
+  "title": "Post-Upload",
+  "version": "1.0.0",
+  "websiteUrl": "https://post-upload.com",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.post-upload.com/mcp",
+      "headers": [
+        {
+          "description": "Optional. OAuth 2.1 sign-in is supported with no header. For API-key clients, send 'ApiKey YOUR_API_KEY' using a key from Dashboard > API Keys.",
+          "isSecret": true,
+          "placeholder": "ApiKey YOUR_API_KEY",
+          "name": "Authorization"
+        }
+      ]
+    }
+  ]
+}

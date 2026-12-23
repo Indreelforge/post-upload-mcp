@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "post-upload": {
+      "url": "https://api.post-upload.com/mcp",
+      "headers": { "Authorization": "ApiKey YOUR_API_KEY" }
+    }
+  }
+}
